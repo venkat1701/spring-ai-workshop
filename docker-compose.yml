@@ -1,0 +1,5 @@
+services:
+  chroma_server:
+    image: ghcr.io/chroma-core/chroma:latest
+    ports:
+      - "8000:8000"
